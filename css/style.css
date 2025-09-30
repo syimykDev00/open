@@ -838,6 +838,9 @@ button {
         padding: 8px 18px;
         font-size: 15px;
     }
+    .take-block-line {
+        width: 90%;
+    }
 }
 
 @media (max-width: 375px) {
